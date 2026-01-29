@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+opencv-python>=4.9.0.80
+numpy>=1.23.0
+python-multipart
+tensorflow>=2.10.0
+tensorflow-hub>=0.12.0
